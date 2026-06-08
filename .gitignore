@@ -1,0 +1,15 @@
+# Node
+js_workspace/node_modules/
+
+# Build output
+js_workspace/dist/
+
+# Vite cache
+js_workspace/.vite/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
